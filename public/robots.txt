@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /*
+Host: jeevan-u.github.io
