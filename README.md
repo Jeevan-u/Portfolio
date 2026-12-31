@@ -1,118 +1,162 @@
-<h1 align="center">Jeevan's Portfolio</h1>
+# 🚀 Portfolio-React
 
-Based on the [developer-portfolio](https://github.com/Jeevan-u/portfolio) template by Jeevan K L.
+[![React](https://img.shields.io/badge/React-19.2.7-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://reactjs.org/)
+[![Three.js](https://img.shields.io/badge/Three.js-r152-000000?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
+[![Framer Motion](https://img.shields.io/badge/Framer_Motion-11.0.2-0055FF?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
+[![Vercel](https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+[![License](https://img.shields.io/badge/License-MIT-4ade80?style=for-the-badge&logo=mit&logoColor=white)](LICENSE)
 
-## Software Developer Portfolio Template built with Next.js, bootstrap that helps you showcase your work and skills as a software developer.
+**Live Demo:** [https://portfolio-react-rosy-eight.vercel.app](https://portfolio-react-rosy-eight.vercel.app)
 
-<p align="center">
-  <kbd>
-    <img src="https://github.com/Jeevan-u/portfolio"></img>
-  </kbd>
-</p>
+A modern, interactive 3D portfolio template built with React, Three.js, and Framer Motion. Fully customizable with zero coding required.
 
-## To view a live example, **[click here](https://jeevan-u.github.io/portfolio/)**.
+---
 
-Just Edit `portfolio.js` to get your personal portfolio. Feel free to use it as-is or customize it as much as you want.
+## ✨ Features
 
-But if you want to **contribute** and make this much better for other developers have a look at
-[Issues](https://github.com/Jeevan-u/portfolio/issues).
+- 🎨 Interactive 3D avatar with smooth animations
+- 📱 Fully responsive on all devices
+- 🎯 Glass-morphism UI with dark theme
+- 📧 Functional contact form with EmailJS integration
+- 🖼️ Dynamic project showcase with filtering
+- 📊 Visual skill representation
+- 🚀 Smooth scroll and page transitions
+- 🎭 Customizable without touching code
 
-If you created something awesome and want to contribute then feel free to open an
-[pull request](https://github.com/Jeevan-u/portfolio/pulls).
+---
 
-## Sections
-
-✔️ Summary and About me\
-✔️ Skills\
-✔️ Education\
-✔️ Work Experience\
-✔️ Feedbacks\
-✔️ Projects\
-✔️ Github Profile
-
-## Getting Started
-
-These instructions will get you a copy of the project up and running on your local machine for development and testing
-purposes.
-
-You'll need [Git](https://git-scm.com) and [Node.js](https://nodejs.org/en/download/) (which comes with
-[npm](http://npmjs.com)) installed on your computer. <br> **For Windows** Install Visual C++ Build Environment:
-[Visual Studio Build Tools](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools)
+## 📁 Project Structure
 
 ```
-node@v10.16.0 or higher
-npm@6.9.0 or higher
-git@2.17.1 or higher
+Portfolio-React/
+└── frontend/
+    ├── public/
+    │   ├── index.html
+    │   └── favicon.ico
+    ├── src/
+    │   ├── assets/
+    │   │   ├── CV/              ← Your CV goes here
+    │   │   │   └── resume.html
+    │   │   └── images/          ← Project images go here
+    │   │       ├── Api.png
+    │   │       ├── Auth.png
+    │   │       ├── block.jpg
+    │   │       ├── ecom.jpg
+    │   │       └── portfolio.png
+    │   ├── components/          ← Don't touch these
+    │   │   ├── Navbar.jsx
+    │   │   ├── Hero.jsx
+    │   │   ├── About.jsx
+    │   │   ├── Skills.jsx
+    │   │   ├── Projects.jsx
+    │   │   ├── Contact.jsx
+    │   │   └── Footer.jsx
+    │   ├── data/
+    │   │   └── PortfolioContent.js  ← 🔥 ONLY EDIT THIS
+    │   ├── styles/              ← CSS files (optional)
+    │   ├── App.js
+    │   └── index.js
+    ├── .env                     ← EmailJS keys (optional)
+    ├── .gitignore
+    ├── package.json
+    └── README.md
 ```
 
-## How To Use
+---
 
-1. Fork this repository and clone it to your local machine.
+## 🚀 Quick Setup
 
 ```bash
-$ git clone https://github.com/<your-username>/developer-portfolio.git
+git clone https://github.com/Jeevan-u/Portfolio-React.git
+cd Portfolio-React/frontend
+npm install
+npm start
 ```
 
-2. Go into the repository
+## ✏️ Customize in 3 Steps
 
+### Step 1: Edit Content
+**Only file to edit:** `/frontend/src/data/PortfolioContent.js`
+
+Change everything:
+- **Hero:** name, title, bio, stats, tech stack
+- **About:** description, skills, stats
+- **Projects:** add/remove projects, images, links
+- **Contact:** email, social links, availability
+- **Skills:** add/remove skills with levels
+
+### Step 2: Add Your CV
 ```bash
-$ cd developer-portfolio
+# Place your CV in:
+/frontend/src/assets/CV/your_cv.pdf
+
+# Update import in /frontend/src/components/Hero.jsx:
+import cvPDF from "../assets/CV/your_cv.pdf";
 ```
 
-3. Install dependencies
-
+### Step 3: Add Project Images
 ```bash
-$ yarn
+# Place images in:
+/frontend/src/assets/images/your-image.png
+
+# Import in PortfolioContent.js:
+import Project1 from "../assets/images/your-image.png";
 ```
 
-4. Edit `portfolio.js`
+---
 
-5. Start your development server
+## 📧 Contact Form Setup (Optional)
 
-```bash
-$ yarn dev
+1. Sign up at [EmailJS](https://www.emailjs.com/)
+2. Create a service and template
+3. Create `.env` file in `/frontend/`:
+
+```env
+REACT_APP_EMAILJS_SERVICE_ID=your_service_id
+REACT_APP_EMAILJS_TEMPLATE_ID=your_template_id
+REACT_APP_EMAILJS_PUBLIC_KEY=your_public_key
 ```
 
-## Linking Portfolio to Github
+---
 
-```javascript
-  //  portfolio.js
-  githubUserName: 'YOUR GITHUB USERNAME HERE',
-```
+## 🚀 Deploy to Vercel
 
-#### Using Emojis
+1. Push to GitHub
+2. Import repository to [Vercel](https://vercel.com)
+3. Add environment variables (if using EmailJS)
+4. Deploy!
 
-For adding emoji 😃 into the texts in `Portfolio.js`, use the `emoji()` function and pass the text you need as an
-argument. This would help in keeping emojis compatible across different browsers and platforms.
+---
 
-## Technologies Used
+## 🛠️ Tech Stack
 
-- [Next.js](https://nextjs.org/)
-- [axios](https://www.npmjs.com/package/axios)
-- [reactstrap](https://reactstrap.github.io/)
-- [react-reveal](https://www.react-reveal.com/)
-- [react-lottie](https://www.npmjs.com/package/react-lottie)
-- [react-easy-emoji](https://github.com/appfigures/react-easy-emoji)
-- [react-headroom](https://github.com/KyleAMathews/react-headroom)
-- [color-thief](https://github.com/lokesh/color-thief)
+- **React 19** - UI Framework
+- **Three.js + React Three Fiber** - 3D Graphics
+- **Framer Motion** - Animations
+- **EmailJS** - Contact Form
+- **CSS3** - Styling
 
-## Illustrations
+---
 
-- [Lottie File Source](https://lottiefiles.com)
+## 📝 License
 
-## Icons
+MIT License - Feel free to use for personal or commercial projects.
 
-Iconify Icons are used in the skill section. You can find all the icons here: [Iconify](https://icon-sets.iconify.design/).
+---
 
-## For the Future
+## 👨‍💻 Created by
 
-If you can help us with these. Please don't hesitate to open a
-[pull request](https://github.com/Jeevan-u/portfolio/pulls).
+**Jeevan K L** - AI/ML & Software Developer
 
-- Enable Dark Mode
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jeevan-u)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeevan-k-l-888537317/)
 
-- Add More Sections
+---
 
-## Template credit
+## ⭐ Support
 
-This portfolio is based on [developer-portfolio](https://github.com/1hanzla100/developer-portfolio) by Hanzla Tauqeer.
+If you found this useful, please give it a ⭐ on GitHub!
+
+---
+
+**Made with ❤️ by Jeevan K L**
