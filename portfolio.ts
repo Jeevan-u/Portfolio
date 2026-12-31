@@ -129,7 +129,7 @@ export const seoData: SEODataType = {
   description:
     "B.Tech CSE (AI/ML) student building RAG systems, deep learning models, backend microservices, and full-stack web applications. Open to AI/ML and software engineering internships.",
   author: "Jeevan K L",
-  image: "https://avatars.githubusercontent.com/u/Jeevan-u",
+  image: "https://jeevan-u.github.io/portfolio/img/jeevan.jpg",
   url: "https://jeevan-u.github.io/portfolio/",
   keywords: [
     "Jeevan K L",

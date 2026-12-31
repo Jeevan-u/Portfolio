@@ -1,7 +1,6 @@
 import React, { useEffect } from "react";
 import { greetings } from "../portfolio";
 import { Button, Container, Row, Col } from "reactstrap";
-import GreetingLottie from "../components/DisplayLottie";
 import SocialLinks from "../components/SocialLinks";
 
 const Greetings = () => {
@@ -47,8 +46,13 @@ const Greetings = () => {
                     </div>
                   )}
                 </Col>
-                <Col lg="6">
-                  <GreetingLottie animationPath="/lottie/coding.json" />
+                <Col lg="6" className="text-center">
+                  <img
+                    src="/img/jeevan.jpg"
+                    alt="Jeevan K L"
+                    className="img-fluid rounded-circle shadow-lg"
+                    style={{ maxWidth: "320px", border: "6px solid rgba(255,255,255,0.85)" }}
+                  />
                 </Col>
               </Row>
             </div>
